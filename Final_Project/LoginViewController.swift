@@ -7,7 +7,9 @@
 
 import UIKit
 
-class LoginViewController: UIViewController {
+import UIKit
+
+final class LoginViewController: UIViewController {
 
     @IBOutlet weak var identifierTextField: UITextField!
     @IBOutlet weak var passwordTextField: UITextField!
@@ -51,13 +53,14 @@ class LoginViewController: UIViewController {
             navigateToMainApp()
         case .failure(let error):
             showAlert(title: "เข้าสู่ระบบไม่สำเร็จ", message: error.message)
+        }
     }
 
     @IBAction func forgotPasswordTapped(_ sender: UIButton) {
         let trimmedId = (identifierTextField.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         if let user = UserSessionManager.shared.getAllUsers().first(where: { $0.identifier.lowercased() == trimmedId }) {
             showAlert(title: "ข้อมูลรหัสผ่าน", message: "รหัสผ่านของ \(user.identifier) คือ: \(user.password)")
-        }else {
+        } else {
             showAlert(title: "ลืมรหัสผ่าน", message: "กรุณากรอกอีเมลหรือชื่อผู้ใช้ให้ตรงกับบัญชีที่สมัครไว้ก่อนกดลืมรหัสผ่าน")
         }
     }
@@ -75,7 +78,7 @@ class LoginViewController: UIViewController {
         mainVC.modalPresentationStyle = .fullScreen
 
         if let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-            let window = windowScene.windows.first {
+           let window = windowScene.windows.first {
             window.rootViewController = mainVC
             window.makeKeyAndVisible()
             UIView.transition(with: window, duration: 0.25, options: .transitionCrossDissolve, animations: nil)

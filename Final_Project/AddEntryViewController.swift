@@ -102,19 +102,29 @@ class AddEntryViewController: UIViewController {
             view.endEditing(true)
         }
 
-        // MARK: - Star Rating Logic
+    // MARK: - Star Rating Logic
         private func updateStarUI() {
             ratingLabel.text = "\(currentRating).0 / 5.0"
             let desc = ratingDescriptions[currentRating] ?? ""
             ratingDetailButton.setTitle("★ \(currentRating).0 — \(desc)", for: .normal)
 
-            // เรียงปุ่มดาวจากซ้ายไปขวาอัตโนมัติ ไม่ต้องตั้ง Tag เอง
-            let sortedStars = starButtons.sorted { $0.frame.minX < $1.frame.minX }
-            for (index, button) in sortedStars.enumerated() {
-                let starValue = index + 1
+            for button in starButtons {
+                let starValue = button.tag > 0 ? button.tag : 1
                 let iconName = starValue <= currentRating ? "star.fill" : "star"
                 button.setImage(UIImage(systemName: iconName), for: .normal)
             }
+        }
+
+        @IBAction func starButtonTapped(_ sender: UIButton) {
+            if (1...5).contains(sender.tag) {
+                currentRating = sender.tag
+            } else {
+                let sortedStars = starButtons.sorted { $0.frame.minX < $1.frame.minX }
+                if let index = sortedStars.firstIndex(of: sender) {
+                    currentRating = index + 1
+                }
+            }
+            updateStarUI()
         }
 
         // MARK: - IBActions (ลากเชื่อมกับปุ่มใน Storyboard)
@@ -136,13 +146,13 @@ class AddEntryViewController: UIViewController {
             }
         }
 
-        @IBAction func starButtonTapped(_ sender: UIButton) {
-            let sortedStars = starButtons.sorted { $0.frame.minX < $1.frame.minX }
-            if let index = sortedStars.firstIndex(of: sender) {
-                currentRating = index + 1
-                updateStarUI()
-            }
-        }
+//        @IBAction func starButtonTapped(_ sender: UIButton) {
+//            let sortedStars = starButtons.sorted { $0.frame.minX < $1.frame.minX }
+//            if let index = sortedStars.firstIndex(of: sender) {
+//                currentRating = index + 1
+//                updateStarUI()
+//            }
+//        }
 
         @IBAction func saveButtonTapped(_ sender: UIButton) {
             handleSave(isDraft: false)

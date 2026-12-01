@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="vai-4T-Gr9">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="xGh-WY-6GX">
     <device id="retina6_3" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
@@ -91,7 +91,7 @@
                                                                     </preferredSymbolConfiguration>
                                                                 </buttonConfiguration>
                                                                 <connections>
-                                                                    <action selector="rememberMeTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="GGR-eL-MAf"/>
+                                                                    <action selector="rememberMeTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="6pn-ua-1Lx"/>
                                                                 </connections>
                                                             </button>
                                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="trailing" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="I6j-Qy-6tW">
@@ -103,7 +103,7 @@
                                                                 <state key="normal" title="Button"/>
                                                                 <buttonConfiguration key="configuration" style="plain" title="ลืมรหัสผ่าน?"/>
                                                                 <connections>
-                                                                    <action selector="forgotPasswordTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="Wiw-Xj-xua"/>
+                                                                    <action selector="forgotPasswordTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="ai7-1E-pm5"/>
                                                                 </connections>
                                                             </button>
                                                         </subviews>
@@ -114,7 +114,7 @@
                                                         <state key="normal" title="Button"/>
                                                         <buttonConfiguration key="configuration" style="filled" title="เข้าสู่ระบบ"/>
                                                         <connections>
-                                                            <action selector="loginTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="bN7-o6-20B"/>
+                                                            <action selector="loginTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="Qmf-Pt-k4e"/>
                                                         </connections>
                                                     </button>
                                                 </subviews>
@@ -163,8 +163,7 @@
                                                     <imageReference key="image" image="plus" catalog="system" symbolScale="small"/>
                                                 </buttonConfiguration>
                                                 <connections>
-                                                    <action selector="goToSignupTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="8Kn-6f-XYK"/>
-                                                    <segue destination="gMV-Sc-HT6" kind="show" id="2gs-LX-eqa"/>
+                                                    <action selector="goToSignupTapped:" destination="xGh-WY-6GX" eventType="touchUpInside" id="0yR-R3-WQ8"/>
                                                 </connections>
                                             </button>
                                         </subviews>
@@ -211,9 +210,9 @@
                     </view>
                     <navigationItem key="navigationItem" id="JFf-JB-RNP"/>
                     <connections>
-                        <outlet property="identifierTextField" destination="hww-mq-hk4" id="OZi-kf-KYm"/>
-                        <outlet property="passwordTextField" destination="LO2-VG-e2a" id="tPc-tR-B9q"/>
-                        <outlet property="rememberMeButton" destination="k4u-12-5gj" id="lOD-9W-7AM"/>
+                        <outlet property="identifierTextField" destination="hww-mq-hk4" id="7Q7-yz-q9J"/>
+                        <outlet property="passwordTextField" destination="LO2-VG-e2a" id="ziH-hh-S1i"/>
+                        <outlet property="rememberMeButton" destination="k4u-12-5gj" id="B0b-4h-U2T"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dQ2-Zc-sWp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -606,7 +605,7 @@
                                 <rect key="frame" x="0.0" y="132" width="402" height="659"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="Y8V-SL-iRn">
-                                        <rect key="frame" x="0.0" y="0.0" width="402" height="1881"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="402" height="1885"/>
                                         <subviews>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="maD-ld-6Zy">
                                                 <rect key="frame" x="16" y="16" width="370" height="112"/>
@@ -676,10 +675,10 @@
                                                 </subviews>
                                             </stackView>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="B2C-uJ-3OG">
-                                                <rect key="frame" x="16" y="293.66666666666663" width="370" height="1121.666666666667"/>
+                                                <rect key="frame" x="16" y="293.66666666666663" width="370" height="1125.666666666667"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="VsR-LN-ISG">
-                                                        <rect key="frame" x="16" y="16" width="338" height="1089.6666666666667"/>
+                                                        <rect key="frame" x="16" y="16" width="338" height="1093.6666666666667"/>
                                                         <subviews>
                                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s8m-St-w0r">
                                                                 <rect key="frame" x="0.0" y="0.0" width="338" height="40.333333333333336"/>
@@ -718,13 +717,13 @@
                                                                 <color key="trackTintColor" systemColor="systemGray4Color"/>
                                                             </progressView>
                                                             <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Tbb-rc-tfR">
-                                                                <rect key="frame" x="0.0" y="124.66666666666674" width="338" height="965"/>
+                                                                <rect key="frame" x="0.0" y="124.66666666666674" width="338" height="969"/>
                                                                 <subviews>
                                                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="La5-dG-CAe">
-                                                                        <rect key="frame" x="0.0" y="0.0" width="106" height="965"/>
+                                                                        <rect key="frame" x="0.0" y="0.0" width="106" height="969"/>
                                                                         <subviews>
                                                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="29W-xB-MKp">
-                                                                                <rect key="frame" x="8" y="12" width="90" height="941"/>
+                                                                                <rect key="frame" x="8" y="12" width="90" height="945"/>
                                                                                 <subviews>
                                                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2E3-bg-eUH">
                                                                                         <rect key="frame" x="18.333333333333339" y="0.0" width="53.666666666666657" height="40"/>
@@ -737,13 +736,13 @@
                                                                                         <buttonConfiguration key="configuration" style="plain" image="book.fill" catalog="system"/>
                                                                                     </button>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="18" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DS2-fL-OnC">
-                                                                                        <rect key="frame" x="33.666666666666671" y="44" width="23" height="876"/>
+                                                                                        <rect key="frame" x="33.666666666666671" y="44" width="23" height="880"/>
                                                                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                                                                         <nil key="textColor"/>
                                                                                         <nil key="highlightedColor"/>
                                                                                     </label>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="หนังสือ" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KXI-UN-KUc">
-                                                                                        <rect key="frame" x="24.666666666666671" y="923.99999999999989" width="41" height="17"/>
+                                                                                        <rect key="frame" x="24.666666666666671" y="927.99999999999989" width="41" height="17"/>
                                                                                         <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
                                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                                         <nil key="highlightedColor"/>
@@ -760,11 +759,11 @@
                                                                         </constraints>
                                                                     </view>
                                                                     <view contentMode="scaleToFill" id="W0t-Gh-9Ij">
-                                                                        <rect key="frame" x="116" y="0.0" width="106" height="965"/>
+                                                                        <rect key="frame" x="116" y="0.0" width="106" height="969"/>
                                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                                         <subviews>
                                                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="8D9-oC-Sex">
-                                                                                <rect key="frame" x="8" y="12" width="90" height="941"/>
+                                                                                <rect key="frame" x="8" y="12" width="90" height="945"/>
                                                                                 <subviews>
                                                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ehx-io-WKw">
                                                                                         <rect key="frame" x="17.666666666666654" y="0.0" width="54.666666666666657" height="40"/>
@@ -777,13 +776,13 @@
                                                                                         <buttonConfiguration key="configuration" style="plain" image="film.fill" catalog="system"/>
                                                                                     </button>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="16" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kXG-hX-eld">
-                                                                                        <rect key="frame" x="33.666666666666657" y="44" width="23" height="876"/>
+                                                                                        <rect key="frame" x="33.666666666666657" y="44" width="23" height="880"/>
                                                                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                                                                         <nil key="textColor"/>
                                                                                         <nil key="highlightedColor"/>
                                                                                     </label>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="หนัง" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GsB-Tm-hSq">
-                                                                                        <rect key="frame" x="32.666666666666657" y="923.99999999999989" width="24.666666666666671" height="17"/>
+                                                                                        <rect key="frame" x="32.666666666666657" y="927.99999999999989" width="24.666666666666671" height="17"/>
                                                                                         <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
                                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                                         <nil key="highlightedColor"/>
@@ -801,11 +800,11 @@
                                                                         </constraints>
                                                                     </view>
                                                                     <view contentMode="scaleToFill" id="0LV-Lt-2ie">
-                                                                        <rect key="frame" x="232" y="0.0" width="106" height="965"/>
+                                                                        <rect key="frame" x="232" y="0.0" width="106" height="969"/>
                                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                                         <subviews>
                                                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="bFW-AB-MM8">
-                                                                                <rect key="frame" x="8" y="12" width="90" height="941"/>
+                                                                                <rect key="frame" x="8" y="12" width="90" height="945"/>
                                                                                 <subviews>
                                                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fjn-Ar-F01">
                                                                                         <rect key="frame" x="21.333333333333318" y="0.0" width="47.333333333333343" height="40"/>
@@ -818,13 +817,13 @@
                                                                                         <buttonConfiguration key="configuration" style="plain" image="book.closed.fill" catalog="system"/>
                                                                                     </button>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="8" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BUe-nl-mOX">
-                                                                                        <rect key="frame" x="38.333333333333314" y="44" width="13.333333333333336" height="876"/>
+                                                                                        <rect key="frame" x="38.333333333333314" y="44" width="13.333333333333336" height="880"/>
                                                                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                                                                         <nil key="textColor"/>
                                                                                         <nil key="highlightedColor"/>
                                                                                     </label>
                                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="มังงะ" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vna-OO-VND">
-                                                                                        <rect key="frame" x="30.666666666666686" y="923.99999999999989" width="28.666666666666671" height="17"/>
+                                                                                        <rect key="frame" x="30.666666666666686" y="927.99999999999989" width="28.666666666666671" height="17"/>
                                                                                         <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
                                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                                         <nil key="highlightedColor"/>
@@ -855,7 +854,7 @@
                                                 </constraints>
                                             </view>
                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="fEd-DG-pMI">
-                                                <rect key="frame" x="16" y="1435.3333333333333" width="370" height="40.333333333333258"/>
+                                                <rect key="frame" x="16" y="1439.3333333333333" width="370" height="40.333333333333258"/>
                                                 <subviews>
                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OPt-kT-YQb">
                                                         <rect key="frame" x="0.0" y="0.0" width="370" height="40.333333333333336"/>
@@ -871,7 +870,7 @@
                                                 </subviews>
                                             </stackView>
                                             <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="T2u-K8-aNp">
-                                                <rect key="frame" x="16" y="1495.6666666666667" width="370" height="245"/>
+                                                <rect key="frame" x="16" y="1499.6666666666667" width="370" height="245"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="245" id="VQb-bc-irO"/>
                                                 </constraints>
@@ -937,7 +936,7 @@
                                                 </cells>
                                             </collectionView>
                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="HzI-Bg-O2H">
-                                                <rect key="frame" x="16" y="1760.6666666666667" width="370" height="96.333333333333258"/>
+                                                <rect key="frame" x="16" y="1764.6666666666667" width="370" height="96.333333333333258"/>
                                                 <subviews>
                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jlI-6k-c3u">
                                                         <rect key="frame" x="0.0" y="0.0" width="370" height="40.333333333333336"/>
@@ -1356,7 +1355,7 @@
                                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="JRk-Zv-T8v">
                                                         <rect key="frame" x="16" y="39.666666666666515" width="338" height="34.333333333333343"/>
                                                         <subviews>
-                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="z33-7S-JIu">
+                                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="z33-7S-JIu">
                                                                 <rect key="frame" x="0.0" y="0.0" width="61.333333333333336" height="34.333333333333336"/>
                                                                 <color key="tintColor" red="0.068384976159999999" green="0.37855832039999998" blue="0.0011908806269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
@@ -1365,32 +1364,34 @@
                                                                     <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpInside" id="Fhm-8i-Yk1"/>
                                                                 </connections>
                                                             </button>
-                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DmQ-cx-hfm">
+                                                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DmQ-cx-hfm">
                                                                 <rect key="frame" x="69.333333333333329" y="0.0" width="60.999999999999986" height="34.333333333333336"/>
                                                                 <color key="tintColor" red="0.068384976159999999" green="0.37855832039999998" blue="0.0011908806269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
                                                                 <buttonConfiguration key="configuration" style="plain" image="star" catalog="system"/>
                                                                 <connections>
-                                                                    <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpOutside" id="a5W-Yv-sZR"/>
                                                                     <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpInside" id="mxR-bT-Fip"/>
                                                                 </connections>
                                                             </button>
-                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eSm-J2-HHH">
+                                                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eSm-J2-HHH">
                                                                 <rect key="frame" x="138.33333333333334" y="0.0" width="61.333333333333343" height="34.333333333333336"/>
                                                                 <color key="tintColor" red="0.068384976159999999" green="0.37855832039999998" blue="0.0011908806269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
                                                                 <buttonConfiguration key="configuration" style="plain" image="star" catalog="system"/>
+                                                                <connections>
+                                                                    <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpInside" id="uye-Zj-0sW"/>
+                                                                </connections>
                                                             </button>
-                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PcH-VP-DYt">
+                                                            <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PcH-VP-DYt">
                                                                 <rect key="frame" x="207.66666666666666" y="0.0" width="60.999999999999972" height="34.333333333333336"/>
                                                                 <color key="tintColor" red="0.068384976159999999" green="0.37855832039999998" blue="0.0011908806269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
                                                                 <buttonConfiguration key="configuration" style="plain" image="star" catalog="system"/>
                                                                 <connections>
-                                                                    <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpOutside" id="ViN-V6-Hpz"/>
+                                                                    <action selector="starButtonTapped:" destination="vai-4T-Gr9" eventType="touchUpInside" id="Gny-Bv-RzW"/>
                                                                 </connections>
                                                             </button>
-                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YNG-hx-Y5H">
+                                                            <button opaque="NO" tag="5" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YNG-hx-Y5H">
                                                                 <rect key="frame" x="276.66666666666669" y="0.0" width="61.333333333333314" height="34.333333333333336"/>
                                                                 <color key="tintColor" red="0.068384976159999999" green="0.37855832039999998" blue="0.0011908806269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
@@ -2053,7 +2054,7 @@
                                                         <state key="normal" title="Button"/>
                                                         <buttonConfiguration key="configuration" style="filled" title="สร้างบัญชีใหม่"/>
                                                         <connections>
-                                                            <action selector="createAccountTapped:" destination="gMV-Sc-HT6" eventType="touchUpInside" id="Ju7-2T-vHp"/>
+                                                            <action selector="createAccountTapped:" destination="gMV-Sc-HT6" eventType="touchUpInside" id="xHe-bq-0NO"/>
                                                         </connections>
                                                     </button>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ยืนยันรหัสผ่าน" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="I7b-Us-mfn">
@@ -2117,7 +2118,7 @@
                                                     <imageReference key="image" image="arrow.up.forward" catalog="system" symbolScale="small"/>
                                                 </buttonConfiguration>
                                                 <connections>
-                                                    <action selector="goToLoginTapped:" destination="gMV-Sc-HT6" eventType="touchUpInside" id="8OH-tK-4Gi"/>
+                                                    <action selector="goToLoginTapped:" destination="gMV-Sc-HT6" eventType="touchUpInside" id="S3P-sc-Rax"/>
                                                 </connections>
                                             </button>
                                         </subviews>
@@ -2164,10 +2165,10 @@
                     </view>
                     <navigationItem key="navigationItem" id="HxE-Zy-NsX"/>
                     <connections>
-                        <outlet property="confirmPasswordTextField" destination="P74-bJ-7RH" id="Pj8-tr-tfT"/>
-                        <outlet property="displayNameTextField" destination="t3N-yC-0cw" id="Edd-TN-yg6"/>
-                        <outlet property="identifierTextField" destination="9lQ-jJ-khR" id="34D-zF-mFq"/>
-                        <outlet property="passwordTextField" destination="vKY-vP-cEB" id="fGy-sV-M19"/>
+                        <outlet property="confirmPasswordTextField" destination="P74-bJ-7RH" id="jjd-wb-jbS"/>
+                        <outlet property="displayNameTextField" destination="t3N-yC-0cw" id="lL4-Xd-oYb"/>
+                        <outlet property="identifierTextField" destination="9lQ-jJ-khR" id="oIS-Q4-HE2"/>
+                        <outlet property="passwordTextField" destination="vKY-vP-cEB" id="Mjw-y9-ykq"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="uM9-t1-uBS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>

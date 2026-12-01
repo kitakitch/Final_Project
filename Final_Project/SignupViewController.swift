@@ -44,6 +44,7 @@ final class SignupViewController: UIViewController {
             }
         case .failure(let error):
             showAlert(title: "สมัครสมาชิกไม่สำเร็จ", message: error.message)
+        }
     }
 
     @IBAction func goToLoginTapped(_ sender: UIButton) {
