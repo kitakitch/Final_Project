@@ -11,6 +11,7 @@
     ],
   },
   "files": [
+    { "path": "DB Final", "target-membership": [ "Final_Project/resources" ] },
     {
       "kind": "folder",
       "path": "Final_Project",
